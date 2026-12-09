@@ -1,7 +1,7 @@
 
 
 # EX 2B Jump Game using Greedy Algorithm.
-# DATE : 20-08-26
+# DATE : 09-12-26
 ## AIM:
 To write a Java program to for given constraints.
 You are given an array of integers. Each number represents the maximum number of steps you can jump forward from that position.
@@ -44,8 +44,8 @@ Print the minimum number of jumps to reach the last index (or -1 if unreachable)
 ```
 /*
 Program to implement Reverse a String
-Developed by: VIMALA SAHANA W
-Register Number: 212223040241
+Developed by: SURYAMALAR V 
+Register Number: 212223230224
 */
 import java.util.Scanner;
 
